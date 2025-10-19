@@ -3,10 +3,11 @@
 /////////////////////////////////////////////////////
 const moment = require("moment-timezone");
 const { readdirSync, readFileSync, writeFileSync, existsSync, unlinkSync, rm } = require("fs-extra");
+const express = require('express');
 const { join, resolve } = require("path");
 const { execSync } = require('child_process');
 const logger = require("./utils/log.js");
-const login = require("./lib/Fca-Horizon-Remastered"); 
+const login = require("./lib/fca-auto"); 
 const axios = require("axios");
 const listPackage = JSON.parse(readFileSync('./package.json')).dependencies;
 const listbuiltinModules = require("module").builtinModules;
@@ -428,4 +429,7 @@ function onBot({ models: botModel }) {
         onBot(botData);
     } catch (error) { logger(global.getText('mirai', 'successConnectDatabase', JSON.stringify(error)), '[ DATABASE ]'); }
 })();
+
 process.on('unhandledRejection', (err, p) => {});
+
+

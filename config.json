@@ -4,19 +4,20 @@
     "autoCreateDB": true,
     "iconUnsend": {
         "status": true,
-        "icon": ""
+        "icon": "❤"
     },
     "notiGroup": false,
     "NOTIFICATION": true,
     "allowInbox": true,
     "commandDisabled": [],
     "eventDisabled": [],
-    "BOTNAME": "",
-    "AMDIN_NAME": "",
-    "FACEBOOK_ADMIN": "",
-    "PREFIX": "",
+    "BOTNAME": "Đức",
+    "AMDIN_NAME": "Đức",
+    "FACEBOOK_ADMIN": "Đức",
+    "PREFIX": ".",
     "ADMINBOT": [
-        ""
+        "100028135535085",
+        "61579179887378"
     ],
     "NDH": [
         ""
